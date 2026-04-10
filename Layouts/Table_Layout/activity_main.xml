@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TableRow>
+        <TextView
+            android:text="Table Layout"
+            android:textSize="22sp"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:text="Time:"
+            android:padding="8dp"/>
+
+        <EditText
+            android:id="@+id/editTime"
+            android:layout_width="match_parent"
+            android:hint="Enter Time"
+            android:inputType="time" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:text="First Name:"
+            android:padding="8dp"/>
+
+        <EditText
+            android:id="@+id/eFirstName"
+            android:layout_width="match_parent"
+            android:hint="Enter First Name"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:text="Last Name:"
+            android:padding="8dp"/>
+
+        <EditText
+            android:id="@+id/eLastName"
+            android:layout_width="match_parent"
+            android:hint="Enter Last Name"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <RatingBar
+            android:id="@+id/rBar"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent" />
+    </TableRow>
+
+    <TableRow>
+
+        <Button
+            android:id="@+id/btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Send" />
+    </TableRow>
+
+</TableLayout>
